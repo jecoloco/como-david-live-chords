@@ -1,6 +1,6 @@
 # Canto Como David – Visualizador de acordes en vivo
 
-Sistema para detectar acordes de guitarra mediante Rubato y mostrar automáticamente sus diagramas originales en OBS.
+Sistema para detectar acordes de guitarra mediante Rubato y dibujar sus diagramas SVG en OBS.
 
 ## 1. Iniciar el servidor local
 
@@ -15,8 +15,6 @@ node server.js
 3. Espera a que aparezca:
 
 ```text
-Catálogo cargado: XX acordes.
-
 --------------------------------
 Canto Como David - Chord Server
 --------------------------------
@@ -35,7 +33,7 @@ http://127.0.0.1:8787/
 
 3. Deja abierta esta página.
 
-El visualizador mostrará el mensaje de espera hasta recibir el primer acorde.
+El visualizador mostrará el mensaje de espera hasta recibir el primer acorde. Si el código del visualizador se actualiza, recarga esta página con `Ctrl + R`.
 
 ## 3. Iniciar Rubato
 
@@ -87,7 +85,8 @@ Cada vez que quieras utilizar el sistema:
 - No cerrar la ventana de PowerShell mientras se utiliza el sistema.
 - No cerrar el visualizador local.
 - La extensión de Edge debe permanecer habilitada.
-- El servidor carga automáticamente el catálogo de diagramas desde `C:\acordes`.
+- Las digitaciones verificadas se guardan en `overlay/app.js`; no se cargan imágenes desde `C:\acordes`.
+- Si Rubato envía un acorde sin digitación registrada, el visualizador lo indica en pantalla.
 - Si Rubato no detecta acordes, comprobar que el botón **Listen** esté activo.
 - Si se reinicia el servidor, volver a cargar el visualizador si fuera necesario.
 
