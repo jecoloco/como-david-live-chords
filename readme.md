@@ -32,7 +32,7 @@ Servidor WebSocket activo.
 http://127.0.0.1:8787/
 
 3. Deja abierta esta página.
-
+4. activa la extencion en: edge://extensions/
 El visualizador mostrará el mensaje de espera hasta recibir el primer acorde. Si el código del visualizador se actualiza, recarga esta página con `Ctrl + R`.
 
 ## 3. Iniciar Rubato
