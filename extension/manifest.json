@@ -1,0 +1,24 @@
+
+{
+  "manifest_version": 3,
+  "name": "Canto Como David - Rubato Bridge",
+  "version": "1.0.0",
+  "description": "Conecta Rubato con el visualizador de acordes de Canto Como David.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://helloparthshah.github.io/rubato/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["bridge.js"],
+      "matches": [
+        "https://helloparthshah.github.io/*"
+      ]
+    }
+  ]
+}
