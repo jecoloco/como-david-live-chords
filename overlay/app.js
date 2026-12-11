@@ -492,7 +492,7 @@ function drawChord(name, fingering) {
 
   const left = 60;
   const stringGap = 60;
-  const top = 150;
+  const top = 135;
   const fretHeight = 70;
   const fretCount = 4;
   const right = left + stringGap * 5;
@@ -510,10 +510,10 @@ function drawChord(name, fingering) {
 
   addSvgElement("text", {
     x: 210,
-    y: 58,
+    y: 72,
     "text-anchor": "middle",
     "font-family": "Arial, sans-serif",
-    "font-size": 44,
+    "font-size": 48,
     "font-weight": "bold",
     fill: "#000"
   }, fingering.title);
@@ -636,10 +636,10 @@ function drawChord(name, fingering) {
 
   addSvgElement("text", {
     x: 210,
-    y: 520,
+    y: 490,
     "text-anchor": "middle",
     "font-family": "Arial, sans-serif",
-    "font-size": 48,
+    "font-size": 60,
     "font-weight": "bold",
     fill: "#000"
   }, fingering.label);
